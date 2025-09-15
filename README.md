@@ -51,8 +51,8 @@ A comprehensive testing suite for the DummyJSON API built with TypeScript, featu
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd CodeChallenge
+git clone https://github.com/VicCastillo23/api-test-cypress.git
+cd api-test-cypress
 
 # Install dependencies
 npm install
